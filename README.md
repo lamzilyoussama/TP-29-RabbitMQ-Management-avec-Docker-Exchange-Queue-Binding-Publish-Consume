@@ -28,10 +28,3 @@ Ce TP montre comment lancer RabbitMQ avec son interface de management, créer un
 
 
 ![Message récupéré depuis 2iteQueue](docs/images/09-consume.png)
-
-## Arrêter et supprimer le conteneur
-
-```powershell
-docker stop rabbit-server
-docker rm rabbit-server
-```
